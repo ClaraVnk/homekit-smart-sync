@@ -236,4 +236,4 @@ Python 3.12 and 3.13.
 
 ## License
 
-[MIT](LICENSE) — © 2026 Clara Vnk
+[MIT](LICENSE) — © 2026 Clara Allioli
